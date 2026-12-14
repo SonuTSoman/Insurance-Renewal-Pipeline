@@ -158,32 +158,6 @@ The dashboard consists of five interactive pages.
 - Microsoft Excel
 - Git and GitHub
 
-## Repository Structure
-
-```text
-Insurance-Renewal-Analytics/
-│
-├── README.md
-│
-├── notebooks/
-│   ├── Data_Ingestion.ipynb
-│   └── Data_Cleaning_Transformation.ipynb
-│
-├── src/
-│   ├── ingestion.py
-│   └── transformation.py
-│
-├── outputs/
-│   └── RENEWAL_MASTER.csv
-│
-├── reports/
-│   └── Insurance_Renewal_Dashboard.pbix
-│
-├── docs/
-│   └── Data_Quality_Report.md
-│
-└── requirements.txt
-```
 
 ## Key Insights and Analysis
 
